@@ -270,3 +270,49 @@ Every PDF in this repo with its original download URL, source website, and downl
 | IB/MYP/Year-05/Maths_QuadraticFormula_SQP.pdf | https://www.fullmarkseducation.com/downloads/myp-year-5-worksheets/quadratic-formula.pdf | fullmarkseducation.com | 2026-11-24 |
 | IB/MYP/Year-05/Maths_SineRule_SQP.pdf | https://www.fullmarkseducation.com/downloads/myp-year-5-worksheets/sine-rule.pdf | fullmarkseducation.com | 2026-11-24 |
 | IB/MYP/Year-05/Maths_SamplingBias_SQP.pdf | https://www.fullmarkseducation.com/downloads/myp-year-5-worksheets/sampling-response-bias.pdf | fullmarkseducation.com | 2026-11-24 |
+
+## PART 1 — Class 11 & 12 Added (2026-12-01)
+
+### CBSE Class 12 — Sample Question Papers 2025-26 (Official CBSE Academic)
+
+Official CBSE Sample Question Papers for Class XII (Session 2025-26). Source: cbseacademic.nic.in
+
+| File Path | Original URL | Source Website | Download Date |
+|-----------|-------------|----------------|---------------|
+| CBSE/Class-12/Sample-Papers-2025-26/Physics.pdf | https://cbseacademic.nic.in/web_material/SQP/ClassXII_2025_26/Physics-SQP.pdf | cbseacademic.nic.in | 2026-12-01 |
+| CBSE/Class-12/Sample-Papers-2025-26/Chemistry.pdf | https://cbseacademic.nic.in/web_material/SQP/ClassXII_2025_26/Chemistry-SQP.pdf | cbseacademic.nic.in | 2026-12-01 |
+| CBSE/Class-12/Sample-Papers-2025-26/Biology.pdf | https://cbseacademic.nic.in/web_material/SQP/ClassXII_2025_26/Biology-SQP.pdf | cbseacademic.nic.in | 2026-12-01 |
+| CBSE/Class-12/Sample-Papers-2025-26/Mathematics.pdf | https://cbseacademic.nic.in/web_material/SQP/ClassXII_2025_26/Maths-SQP.pdf | cbseacademic.nic.in | 2026-12-01 |
+| CBSE/Class-12/Sample-Papers-2025-26/English-Core.pdf | https://cbseacademic.nic.in/web_material/SQP/ClassXII_2025_26/EnglishCore-SQP.pdf | cbseacademic.nic.in | 2026-12-01 |
+| CBSE/Class-12/Sample-Papers-2025-26/Accountancy.pdf | https://cbseacademic.nic.in/web_material/SQP/ClassXII_2025_26/Accountancy-SQP.pdf | cbseacademic.nic.in | 2026-12-01 |
+| CBSE/Class-12/Sample-Papers-2025-26/Business-Studies.pdf | https://cbseacademic.nic.in/web_material/SQP/ClassXII_2025_26/BusinessStudies-SQP.pdf | cbseacademic.nic.in | 2026-12-01 |
+| CBSE/Class-12/Sample-Papers-2025-26/Economics.pdf | https://cbseacademic.nic.in/web_material/SQP/ClassXII_2025_26/Economics-SQP.pdf | cbseacademic.nic.in | 2026-12-01 |
+| CBSE/Class-12/Sample-Papers-2025-26/Computer-Science.pdf | https://cbseacademic.nic.in/web_material/SQP/ClassXII_2025_26/ComputerScience-SQP.pdf | cbseacademic.nic.in | 2026-12-01 |
+| CBSE/Class-12/Sample-Papers-2025-26/Informatics-Practices.pdf | https://cbseacademic.nic.in/web_material/SQP/ClassXII_2025_26/InformaticsPractices-SQP.pdf | cbseacademic.nic.in | 2026-12-01 |
+| CBSE/Class-12/Sample-Papers-2025-26/Physical-Education.pdf | https://cbseacademic.nic.in/web_material/SQP/ClassXII_2025_26/PhysicalEducation-SQP.pdf | cbseacademic.nic.in | 2026-12-01 |
+| CBSE/Class-12/Sample-Papers-2025-26/Psychology.pdf | https://cbseacademic.nic.in/web_material/SQP/ClassXII_2025_26/Psychology-SQP.pdf | cbseacademic.nic.in | 2026-12-01 |
+| CBSE/Class-12/Sample-Papers-2025-26/History.pdf | https://cbseacademic.nic.in/web_material/SQP/ClassXII_2025_26/History-SQP.pdf | cbseacademic.nic.in | 2026-12-01 |
+| CBSE/Class-12/Sample-Papers-2025-26/Geography.pdf | https://cbseacademic.nic.in/web_material/SQP/ClassXII_2025_26/Geography-SQP.pdf | cbseacademic.nic.in | 2026-12-01 |
+| CBSE/Class-12/Sample-Papers-2025-26/Political-Science.pdf | https://cbseacademic.nic.in/web_material/SQP/ClassXII_2025_26/PolSci-SQP.pdf | cbseacademic.nic.in | 2026-12-01 |
+| CBSE/Class-12/Sample-Papers-2025-26/Hindi-Core.pdf | https://cbseacademic.nic.in/web_material/SQP/ClassXII_2025_26/HindiCore-SQP.pdf | cbseacademic.nic.in | 2026-12-01 |
+| CBSE/Class-12/Sample-Papers-2025-26/Sanskrit.pdf | https://cbseacademic.nic.in/web_material/SQP/ClassXII_2025_26/SanskritCore-SQP.pdf | cbseacademic.nic.in | 2026-12-01 |
+
+### CBSE Class 11 — Skill Education Sample Question Papers 2025-26 (Official CBSE Academic)
+
+Official CBSE Skill Education Sample Question Papers for Class XI (Session 2025-26). Source: cbseacademic.nic.in
+
+| File Path | Original URL | Source Website | Download Date |
+|-----------|-------------|----------------|---------------|
+| CBSE/Class-11/Skill-Papers-2025-26/801-Retail.pdf | https://cbseacademic.nic.in/web_material/Curriculum26/SQP_MS_XI/801_RETAIL_SQP.pdf | cbseacademic.nic.in | 2026-12-01 |
+| CBSE/Class-11/Skill-Papers-2025-26/802-Information-Technology.pdf | https://cbseacademic.nic.in/web_material/Curriculum26/SQP_MS_XI/802_INFORMATION_TECHNOLOGY_SQP.pdf | cbseacademic.nic.in | 2026-12-01 |
+| CBSE/Class-11/Skill-Papers-2025-26/803-Web-Application.pdf | https://cbseacademic.nic.in/web_material/Curriculum26/SQP_MS_XI/803_WEB_APPLICATION_SQP.pdf | cbseacademic.nic.in | 2026-12-01 |
+| CBSE/Class-11/Skill-Papers-2025-26/804-Automotive.pdf | https://cbseacademic.nic.in/web_material/Curriculum26/SQP_MS_XI/804_AUTOMOTIVE_SQP.pdf | cbseacademic.nic.in | 2026-12-01 |
+| CBSE/Class-11/Skill-Papers-2025-26/809-Food-Production.pdf | https://cbseacademic.nic.in/web_material/Curriculum26/SQP_MS_XI/809_FOOD_PRODUCTION_SQP.pdf | cbseacademic.nic.in | 2026-12-01 |
+| CBSE/Class-11/Skill-Papers-2025-26/810-Front-Office-Operations.pdf | https://cbseacademic.nic.in/web_material/Curriculum26/SQP_MS_XI/810_FRONT_OFFICE_OPERATIONS_SQP.pdf | cbseacademic.nic.in | 2026-12-01 |
+| CBSE/Class-11/Skill-Papers-2025-26/812-Marketing.pdf | https://cbseacademic.nic.in/web_material/Curriculum26/SQP_MS_XI/812_MARKETING_SQP.pdf | cbseacademic.nic.in | 2026-12-01 |
+| CBSE/Class-11/Skill-Papers-2025-26/813-Health-Care.pdf | https://cbseacademic.nic.in/web_material/Curriculum26/SQP_MS_XI/813_HEALTH_CARE_SQP.pdf | cbseacademic.nic.in | 2026-12-01 |
+| CBSE/Class-11/Skill-Papers-2025-26/829-Textile-Design.pdf | https://cbseacademic.nic.in/web_material/Curriculum26/SQP_MS_XI/829_TEXTILE_DESIGN_SQP.pdf | cbseacademic.nic.in | 2026-12-01 |
+| CBSE/Class-11/Skill-Papers-2025-26/833-Business-Administration.pdf | https://cbseacademic.nic.in/web_material/Curriculum26/SQP_MS_XI/833_BUSINESS_ADMINISTRATION_SQP.pdf | cbseacademic.nic.in | 2026-12-01 |
+| CBSE/Class-11/Skill-Papers-2025-26/835-Mass-Media-Studies.pdf | https://cbseacademic.nic.in/web_material/Curriculum26/SQP_MS_XI/835_MASS_MEDIA_STUDIES_SQP.pdf | cbseacademic.nic.in | 2026-12-01 |
+| CBSE/Class-11/Skill-Papers-2025-26/837-Fashion-Studies.pdf | https://cbseacademic.nic.in/web_material/Curriculum26/SQP_MS_XI/837_FASHION_STUDIES_SQP.pdf | cbseacademic.nic.in | 2026-12-01 |
+| CBSE/Class-11/Skill-Papers-2025-26/841-Yoga.pdf | https://cbseacademic.nic.in/web_material/Curriculum26/SQP_MS_XI/841_YOGA_SQP.pdf | cbseacademic.nic.in | 2026-12-01 |

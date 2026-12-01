@@ -33,6 +33,8 @@ CBSE/
   Class-7/School-Papers/         (KVS question banks — single-digit folder retained)
   Class-8/School-Papers/         (KVS question banks — single-digit folder retained)
   Class-9/School-Papers/         (edudel/KVS worksheets — single-digit folder retained)
+  Class-11/Skill-Papers-2025-26/ (CBSE Skill Education SQP — Retail, IT, Web App, Automotive, Food Production, Front Office, Marketing, Health Care, Textile Design, Business Admin, Mass Media, Fashion Studies, Yoga)
+  Class-12/Sample-Papers-2025-26/ (CBSE official board SQP 2025-26 — Physics, Chemistry, Biology, Maths, English Core, Accountancy, Business Studies, Economics, Computer Science, Informatics Practices, PE, Psychology, History, Geography, Political Science, Hindi Core, Sanskrit)
 ICSE/
   Class-06/School-Papers/        (educationobserver.com forum — annual samples 2018)
   Class-07/School-Papers/        (educationobserver.com forum — annual/half-yearly 2018-19)
